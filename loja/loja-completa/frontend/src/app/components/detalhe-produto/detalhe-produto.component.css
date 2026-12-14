@@ -1,0 +1,14 @@
+.container { width: min(1000px, 92%); margin: 0 auto; padding: 38px 0 60px; }
+.voltar { display: inline-block; color: #2563eb; text-decoration: none; margin-bottom: 25px; }
+.detalhe { background: white; border-radius: 16px; padding: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 36px; box-shadow: 0 4px 18px #15223812; }
+.imagem { display: flex; align-items: center; justify-content: center; min-height: 320px; }
+.imagem img { width: 100%; max-height: 390px; object-fit: contain; }
+.informacoes { align-self: center; }
+.marca { color: #687385; }
+h1 { font-size: clamp(26px, 4vw, 36px); margin: 8px 0 18px; }
+.descricao { color: #4b5563; line-height: 1.7; }
+.preco { color: #176b42; font-size: 28px; font-weight: 700; margin: 24px 0 10px; }
+.estoque { color: #687385; }
+.mensagem { text-align: center; padding: 25px; }
+.erro { color: #b42318; }
+@media (max-width: 700px) { .detalhe { grid-template-columns: 1fr; padding: 20px; gap: 12px; } .imagem { min-height: 220px; } }

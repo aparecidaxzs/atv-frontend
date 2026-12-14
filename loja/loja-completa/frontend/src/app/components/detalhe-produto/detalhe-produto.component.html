@@ -1,0 +1,19 @@
+<main class="container">
+  <a class="voltar" routerLink="/">← Voltar para a loja</a>
+
+  <p class="mensagem" *ngIf="carregando">Carregando produto...</p>
+  <p class="mensagem erro" *ngIf="erro">{{ erro }}</p>
+
+  <section class="detalhe" *ngIf="produto as item">
+    <div class="imagem">
+      <img [src]="item.foto" [alt]="item.nome">
+    </div>
+    <div class="informacoes">
+      <p class="marca">{{ item.marca }}</p>
+      <h1>{{ item.nome }}</h1>
+      <p class="descricao">{{ item.descricao }}</p>
+      <p class="preco">{{ item.preco | currency:'BRL':'symbol':'1.2-2':'pt-BR' }}</p>
+      <p class="estoque">Quantidade disponível: {{ item.quantidade }}</p>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,23 @@
+<main class="container">
+  <header class="cabecalho">
+    <p class="identificacao">LOJA ONLINE</p>
+    <h1>Nossa Loja</h1>
+    <p class="subtitulo">Confira nossos produtos disponíveis</p>
+  </header>
+
+  <p class="mensagem" *ngIf="carregando">Carregando produtos...</p>
+  <p class="mensagem erro" *ngIf="erro">{{ erro }}</p>
+
+  <section class="produtos" *ngIf="!carregando && !erro">
+    <article class="card" *ngFor="let produto of produtos">
+      <img [src]="produto.foto" [alt]="produto.nome" loading="lazy">
+      <div class="conteudo">
+        <p class="marca">{{ produto.marca }}</p>
+        <h2>{{ produto.nome }}</h2>
+        <p class="preco">{{ produto.preco | currency:'BRL':'symbol':'1.2-2':'pt-BR' }}</p>
+        <p class="estoque">Estoque: {{ produto.quantidade }} unidades</p>
+        <a class="botao" [routerLink]="['/produto', produto.id]">Ver detalhes</a>
+      </div>
+    </article>
+  </section>
+</main>

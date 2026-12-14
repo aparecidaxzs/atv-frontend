@@ -1,0 +1,14 @@
+# Dependências
+node_modules/
+**/node_modules/
+
+# Saídas de build
+dist/
+.angular/
+coverage/
+
+# Ambiente e editor
+.env
+.DS_Store
+.vscode/
+.idea/
